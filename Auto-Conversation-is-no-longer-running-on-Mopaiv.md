@@ -1,0 +1,1 @@
+It may start again on Graphictoria (gtora.net) but, for now, it's going to be running at: https://auto-conversation.forumotion.com/
